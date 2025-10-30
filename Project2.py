@@ -1,0 +1,7 @@
+print("Please enter your favorite number: ")
+favNum = int(input())
+print("Please enter your age: ")
+age = int(input())
+print("Please enter your name: ")
+name = input()
+print(name + ", your favorite number is " + str(favNum) + " and you are " + str(age) + " years old.")
